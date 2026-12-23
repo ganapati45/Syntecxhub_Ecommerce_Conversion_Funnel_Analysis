@@ -1,0 +1,6 @@
+Traffic_Source,Sessions,Product_Views,Add_To_Cart,Purchases,Revenue_USD,Purchase_Conversion_Pct
+Email,1471,1251,573,301,25366.22,20.46
+Organic Search,5184,3902,1162,391,32595.2,7.54
+Paid Search,3449,2382,882,367,31325.12,10.64
+Referral,2207,1746,667,327,28545.25,14.82
+Social,2689,1789,570,194,16182.78,7.21

@@ -1,0 +1,7 @@
+Sessions: 15,000
+Product views: 11,070
+Add-to-cart: 3,854
+Purchases: 1,580
+Overall visit-to-purchase conversion: 10.53%
+Total revenue: $134,014.57
+Largest stage drop-off: Add to Cart (65.19%)
